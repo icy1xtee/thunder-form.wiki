@@ -23,6 +23,12 @@ Dates of first major alpha-release isn't known yet
 
 ### Design
 
+TODO: 
+
 ### Docs/Wiki
 
+TODO: 
+
 ### Management
+
+TODO: 
