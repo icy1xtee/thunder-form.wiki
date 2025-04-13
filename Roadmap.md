@@ -2,14 +2,17 @@
 
 ## Currently
 As for now, project is in alpha-development mode
+
 I mark every release as 0.0.{version}
 
 If you want to contribute, please, read the developers page (TODO: set link to dev page)
+
 If you want to help any other things read plans below
 
 ## Plans
 
 Firstly, there are a lot of work
+
 Dates of first major alpha-release isn't known yet
 
 ### Develompent
